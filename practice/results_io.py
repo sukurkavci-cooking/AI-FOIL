@@ -1,7 +1,11 @@
 
-# AI-FOIL - CFD Results File Handling
+# AI-FOIL - CFD Results File Handling (Python practice)
+# NOTE: the numbers below are SAMPLE values for practice, not CFD results.
 
 import csv
+from pathlib import Path
+
+CSV_PATH = Path(__file__).resolve().parent / "sample_cfd_results.csv"
 
 # Sample CFD results
 
@@ -11,7 +15,7 @@ drag_coefficients = [0.018, 0.012, 0.015, 0.025, 0.045, 0.085]
 
 # Write results to CSV
 
-with open("results/cfd_results.csv", "w", newline="") as file:
+with open(CSV_PATH, "w", newline="") as file:
 
     writer = csv.writer(file)
 
@@ -28,7 +32,7 @@ print("CFD results saved successfully!")
 
 # Read results from CSV
 
-with open("results/cfd_results.csv", "r") as file:
+with open(CSV_PATH, "r") as file:
 
     reader = csv.reader(file)
 
