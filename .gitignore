@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# ANSYS Workbench / Fluent working files (large, machine-specific)
+ansys/
+*.wbpj
+*_files/
+*.cas
+*.cas.h5
+*.dat.h5
+*.msh
+*.msh.h5
+*.trn
+*.bak
+
+# Editors / OS
+.vscode/
+Thumbs.db
+desktop.ini
