@@ -55,7 +55,21 @@ High-fidelity CFD simulations provide accurate aerodynamic coefficients, but run
 
 ---
 
-## 4. Repository Structure
+## 4. Blind Validation (Unseen Airfoil: NACA 3412, $\alpha = 4^\circ$)
+
+To verify real-world generalization beyond the 27-case dataset, the trained GPR surrogate was used to predict a brand-new, unseen airfoil (**NACA 3412**, $m=0.03, p=0.40, t=0.12$) at $\alpha = 4^\circ$ ($Re = 5 \times 10^5$) in **10 ms**, and then validated independently with a fresh **ANSYS Fluent (`k-ω SST`, Fine ~81k C-mesh)** simulation:
+
+| Coefficient | GPR Surrogate (10 ms) | ANSYS Fluent (Fine 81k) | Absolute Error | Relative Error | Inside $\pm 2\sigma$ (95% CI)? |
+|---|---|---|---|---|---|
+| **$C_L$** | $+0.6978 \pm 0.0032$ | **$+0.6993$** | `0.0015` | **0.22%** | Yes |
+| **$C_D$** | $0.01549 \pm 0.00011$ | **$0.01542$** | `0.00007` *(0.7 drag counts)* | **0.47%** | Yes |
+| **$C_m$** | $-0.0624 \pm 0.0184$ | **$-0.0590$** | `0.0034` | **5.7%** | Yes |
+
+All three aerodynamic coefficients fall within GPR's predicted $\pm 2\sigma$ confidence interval, with sub-1% error on both $C_L$ and $C_D$.
+
+---
+
+## 5. Repository Structure
 
 ```text
 AI-FOIL/
@@ -71,7 +85,7 @@ AI-FOIL/
 
 ---
 
-## 5. Quick Start
+## 6. Quick Start
 
 ```powershell
 # 1. Activate virtual environment
