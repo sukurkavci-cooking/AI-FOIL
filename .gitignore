@@ -19,3 +19,6 @@ ansys/
 .vscode/
 Thumbs.db
 desktop.ini
+
+# External binaries (e.g. XFOIL)
+tools/

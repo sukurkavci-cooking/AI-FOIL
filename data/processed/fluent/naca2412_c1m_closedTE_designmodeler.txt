@@ -1,6 +1,6 @@
-# NACA 2412, chord 1 m, closed trailing edge, 200 points per surface (cosine spacing)
+# NACA 2412, chord 1.0 m, closed TE
 # DesignModeler 3D Curve file. Units: metres.
-# group point x y z  (1=upper LE->TE, 2=lower LE->TE)
+# group point x y z
 1	1	0.0000000000	0.0000000000	0.0000000000
 1	2	-0.0000771191	0.0014006905	0.0000000000
 1	3	-0.0000285677	0.0028043754	0.0000000000
