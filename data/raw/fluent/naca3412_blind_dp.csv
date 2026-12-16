@@ -1,0 +1,7 @@
+# 
+# Extracted from ansys/naca3412_blind_test_files/dp0/FFF-2/Fluent/{cl,cd,cm}-rfile.out (converged at iteration 407, < 1e-6)
+# The parameters defined in the project are:
+# ,P1 - alpha_deg [degree],P2 - cl-op,P3 - cd-op,P4 - cm-op
+# 
+Name,P1,P2,P3,P4
+DP 0,4,0.6987050013902147,-0.03340297456441547,0.05901747021680421
