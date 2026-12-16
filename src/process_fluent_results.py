@@ -14,7 +14,14 @@ from naca import parse_naca4
 
 AIRFOILS = ["0012", "2412", "4412"]
 RAW_DIR = "data/raw/fluent"
+CONV_CSV = "data/processed/convergence_summary.csv"
 OUT_CSV = "data/processed/cfd_results.csv"
+
+conv_df = pd.read_csv(CONV_CSV)
+iter_lookup = {
+    (row["airfoil"], round(float(row["alpha_deg"]), 1)): int(row["iterations_run"])
+    for _, row in conv_df.iterrows()
+}
 
 rows = []
 
@@ -53,7 +60,7 @@ for code in AIRFOILS:
             "CD": round(cd, 6),
             "Cm": round(cm, 6),
             "converged": True,
-            "iterations": np.nan,
+            "iterations": iter_lookup.get((f"NACA {code}", round(alpha, 1)), np.nan),
             "runtime": np.nan,
         })
 
