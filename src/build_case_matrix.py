@@ -11,7 +11,7 @@ from calculations import calculate_reynolds
 from naca import parse_naca4
 
 # Calisma plani sabitleri
-AIRFOILS = ["0012", "2412", "4412"]
+AIRFOILS = ["0012", "2312", "2412", "4312", "4412"]
 ALPHAS_DEG = [-4, -2, 0, 2, 4, 6, 8, 10, 12]   # 9 aci -> 3 x 9 = 27 vaka
 CHORD = 1.0                                    # m
 REYNOLDS = 500000                              # 5 x 10^5

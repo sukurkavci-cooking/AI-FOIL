@@ -12,7 +12,7 @@ import pandas as pd
 from dataset_schema import DATASET_COLUMNS, validate_dataset
 from naca import parse_naca4
 
-AIRFOILS = ["0012", "2412", "4412"]
+AIRFOILS = ["0012", "2312", "2412", "4312", "4412"]
 RAW_DIR = "data/raw/fluent"
 CONV_CSV = "data/processed/convergence_summary.csv"
 OUT_CSV = "data/processed/cfd_results.csv"
