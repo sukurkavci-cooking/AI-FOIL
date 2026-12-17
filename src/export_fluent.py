@@ -8,7 +8,7 @@ import os
 import numpy as np
 from naca import generate_naca4
 
-AIRFOILS = ["0012", "2412", "4412", "3412"]
+AIRFOILS = ["0012", "2412", "4412", "3412", "2312", "4312"]
 CHORD = 1.0
 N_POINTS = 200
 OUT_DIR = "data/processed/fluent"
